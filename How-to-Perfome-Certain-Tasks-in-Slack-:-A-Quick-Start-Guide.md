@@ -10,7 +10,7 @@
 
 Slack is the operating system for work. By bringing together people, processes, data, agents, and AI into one conversational interface, Slack transforms how organizations accomplish their goals.
 
-![Slack overview](https://images.app.goo.gl/Tvzidfy7Rq2ccbBp9)
+![Slack overview](https://github.com/LilaSamarji/Test/blob/main/slack1.jpeg)
 
 ## What is a Bot in Slack ? 
 
