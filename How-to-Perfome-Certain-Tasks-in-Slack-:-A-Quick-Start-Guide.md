@@ -15,6 +15,10 @@ Slack is the operating system for work. By bringing together people, processes, 
 ## What is a Bot in Slack ? 
 
 A Slack bot is an automated program that runs within the Slack messaging platform, designed to perform various tasks and interact with users. These bots can be programmed to respond to specific commands, provide information, and integrate with other tools and services to streamline workflows and enhance productivity.
+<div>
+<img src="https://github.com/LilaSamarji/Test/blob/main/bot.png" alt="Slack-Bot1" width="400" height="300" />
+<img src="https://github.com/LilaSamarji/Test/blob/main/bot2.png" alt="Slack-Bot2" width="400" height="300" />
+</div>
 
 ## What is a Channel in Slack ? 
   Work is organized into dedicated spaces called channels. Channels bring order and clarity, and you can create them for any project or team.
@@ -47,7 +51,7 @@ The bot is now active in the channel and can respond to commands or send automat
 ---
 
 
-## Task : # Set Channel-Specific Notification Preferences
+## Task : Set Channel-Specific Notification Preferences
 
 ### Purpose  
 Customize notifications so you’re only alerted to the activity that matters in each channel.
