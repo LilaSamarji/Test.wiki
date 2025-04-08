@@ -10,6 +10,8 @@
 
 Slack is the operating system for work. By bringing together people, processes, data, agents, and AI into one conversational interface, Slack transforms how organizations accomplish their goals.
 
+![Slack overview](https://images.app.goo.gl/Tvzidfy7Rq2ccbBp9)
+
 ## What is a Bot in Slack ? 
 
 A Slack bot is an automated program that runs within the Slack messaging platform, designed to perform various tasks and interact with users. These bots can be programmed to respond to specific commands, provide information, and integrate with other tools and services to streamline workflows and enhance productivity.
