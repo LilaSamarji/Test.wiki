@@ -33,13 +33,7 @@ Use bots to automate tasks, send alerts, or integrate external services into you
 - The bot must already be installed in the workspace or be available in the app directory.
 
 ### Steps  
-1. Open the **channel** where you want to add the bot.  
-2. Click the **channel name** at the top to open channel settings.  
-3. Select **"Integrations"** or **"Add an App"**.  
-4. In the search bar, type the bot’s name (e.g., `@Standuply`, `@GitHub`).  
-5. Click the bot and then click **"Add to Channel"** or **"Connect"**.  
-6. Configure any required settings (e.g., permissions, notification types).  
-7. The bot will now appear in the member list and may send a welcome message.
+![Steps overview](https://github.com/LilaSamarji/Test/blob/main/steps.png)
 
 ### Expected Outcome  
 The bot is now active in the channel and can respond to commands or send automated messages.
