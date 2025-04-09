@@ -34,7 +34,7 @@ Use bots to automate tasks, send alerts, or integrate external services into you
 
 ### Steps  
 
-<img src="https://github.com/LilaSamarji/Test/blob/main/steps.png" alt="Steps overview" width="400" height="300" />
+<img src="https://github.com/LilaSamarji/Test/blob/main/steps.png" alt="Steps overview" width="500" height="600" />
 
 ### Expected Outcome  
 The bot is now active in the channel and can respond to commands or send automated messages.
