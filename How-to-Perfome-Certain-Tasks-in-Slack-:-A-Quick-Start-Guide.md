@@ -33,7 +33,8 @@ Use bots to automate tasks, send alerts, or integrate external services into you
 - The bot must already be installed in the workspace or be available in the app directory.
 
 ### Steps  
-![Steps overview](https://github.com/LilaSamarji/Test/blob/main/steps.png)
+
+<img src="https://github.com/LilaSamarji/Test/blob/main/steps.png" alt="Steps overview" width="400" height="300" />
 
 ### Expected Outcome  
 The bot is now active in the channel and can respond to commands or send automated messages.
