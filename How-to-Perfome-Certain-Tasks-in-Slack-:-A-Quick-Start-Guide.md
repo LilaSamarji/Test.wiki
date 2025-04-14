@@ -56,15 +56,8 @@ Customize notifications so you’re only alerted to the activity that matters in
 - The chat platform must support per-channel notification settings.
 
 ###  Steps  
-1. Go to the **channel** where you want to change notification preferences.  
-2. Click the **channel name** to open settings.  
-3. Select **"Notification Preferences"**.  
-4. Choose your desired level:
-   - `All messages` – Notify for every message.
-   - `Mentions only` – Notify only when mentioned.
-   - `Nothing` – Mute the channel.
-5. (Optional) Customize keyword alerts or mobile preferences if supported.  
-6. Save your settings (if required).
+
+<img src="https://github.com/LilaSamarji/Test/blob/main/second_diagram.png" alt="Steps overview" width="500" height="600" />
 
 ### Expected Outcome  
 You’ll now only receive notifications from the channel based on your selected preference.
