@@ -57,7 +57,7 @@ Customize notifications so you’re only alerted to the activity that matters in
 
 ###  Steps  
 
-<img src="https://github.com/LilaSamarji/Test/blob/main/second_diagram.png" alt="Steps" width="500" height="600" />
+<img src="https://github.com/LilaSamarji/Test/blob/main/second_diagram.png" alt="Steps" />
 
 ### Expected Outcome  
 You’ll now only receive notifications from the channel based on your selected preference.
