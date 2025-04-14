@@ -56,8 +56,25 @@ Customize notifications so you’re only alerted to the activity that matters in
 - The chat platform must support per-channel notification settings.
 
 ###  Steps  
+1. Open Slack and go to the workspace.
 
-<img src="https://github.com/LilaSamarji/Test/blob/main/second_diagram.png" alt="Steps" />
+2. Select the channel you want to customize.
+
+3. Click the channel name at the top to open settings.
+
+4. In the dropdown, click "Notifications".
+
+5. Choose your preference:
+
+    🔁 All new messages
+
+    🔕 Mentions only
+
+    🚫 Nothing
+
+6. (Optional) Click "More notification options" for custom settings like keywords.
+
+7. Click "Done" or close the panel — your settings are saved!
 
 ### Expected Outcome  
 You’ll now only receive notifications from the channel based on your selected preference.
